@@ -110,7 +110,6 @@ jobs:
     if: ${{ needs.check_for_changes.outputs.has_changes == 'true' }}
     runs-on: ubuntu-latest
     # Use the nightly environment with the required secrets
-    environment: nightly
     permissions:
       # Need these permissions for creating GitHub releases
       contents: write

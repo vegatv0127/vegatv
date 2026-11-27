@@ -16,7 +16,6 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment: nightly
     timeout-minutes: 240
     permissions:
       contents: write

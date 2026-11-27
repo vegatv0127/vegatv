@@ -5,7 +5,7 @@ module.exports = async ({github, context, core, artifactDirectory}) => {
   const repo = context.repo;
   const tag = 'action-build';
   const apkName = readFileSync(path.join(artifactDirectory, 'apk-name.txt'), 'utf8').trim();
-  if (!/^vega-v[0-9][a-zA-Z0-9.+_-]*\.apk$/.test(apkName)) throw new Error('Invalid generated APK name');
+  if (!/^denzkie-tv-v[0-9][a-zA-Z0-9.+_-]*\.apk$/.test(apkName)) throw new Error('Invalid generated APK name');
   const assets = [
     {name: apkName, file: 'vega-tv.apk', type: 'application/vnd.android.package-archive'},
   ];
