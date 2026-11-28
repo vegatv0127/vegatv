@@ -99,3 +99,5 @@ google-services.json
 
 # Source-built and cached FFmpeg ARMv7 output
 .native/
+
+build-err.log
